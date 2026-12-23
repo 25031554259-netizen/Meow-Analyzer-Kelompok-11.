@@ -1,46 +1,104 @@
-# Meow Analyzer
+# Meow Analyzer — Kelompok 11
 
-**Implementasi Pengolahan Sinyal Digital untuk Analisis Karakteristik Suara Kucing Menggunakan Filtering, Fundamental Frequency (F0), FFT, dan MFCC.**
+**Meow Analyzer: Implementasi Pengolahan Sinyal Digital untuk Analisis Karakteristik Suara Kucing Menggunakan Filtering, Fundamental Frequency (F0), FFT, dan MFCC.**
 
-## Deskripsi Project
+Repositori ini berisi notebook proyek akhir mata kuliah **Pengolahan Sinyal Digital (PSD)** Kelompok 11. Proyek ini mengolah audio kucing untuk menganalisis karakteristik sinyal berdasarkan tiga kelas suara, yaitu **Meowing**, **Purring**, dan **Growling**.
 
-Meow Analyzer merupakan project implementasi Digital Signal Processing (DSP) yang bertujuan untuk menganalisis karakteristik suara kucing melalui pengolahan sinyal audio. Project ini menggunakan beberapa metode pemrosesan sinyal, yaitu Filtering, Fundamental Frequency (F0), Fast Fourier Transform (FFT), dan Mel-Frequency Cepstral Coefficients (MFCC) untuk mengidentifikasi serta menganalisis karakteristik suara kucing berdasarkan sinyal audio.
+## Anggota Kelompok
 
-## Tujuan Project
+1. Salsabila Dwi Mastora (25031554043)
+2. Neysa Maldy Amantha (25031554078)
+3. Degizza Tamaurel Ramaesya Putri (25031554259)
 
-- Menerapkan konsep Digital Signal Processing dalam analisis suara kucing.
-- Melakukan filtering untuk mengurangi noise pada sinyal audio.
-- Menganalisis frekuensi fundamental (F0) dari suara kucing.
-- Menganalisis karakteristik frekuensi menggunakan FFT.
-- Mengekstraksi fitur audio menggunakan MFCC.
+## Tujuan Proyek
 
-## Metode Pengolahan Sinyal
+Menerapkan teknik pengolahan sinyal digital untuk mengamati dan membandingkan karakteristik suara kucing melalui proses preprocessing, filtering, dan ekstraksi fitur domain waktu serta frekuensi.
 
-1. **Filtering** – Mengurangi noise pada sinyal audio agar kualitas sinyal lebih baik.
-2. **Fundamental Frequency (F0)** – Menganalisis frekuensi dasar yang menjadi karakteristik suara.
-3. **Fast Fourier Transform (FFT)** – Mengubah sinyal dari domain waktu ke domain frekuensi untuk melihat komponen frekuensinya.
-4. **Mel-Frequency Cepstral Coefficients (MFCC)** – Mengekstraksi fitur audio berdasarkan karakteristik spektral suara.
+## Tahapan Pengolahan
 
-## Dataset
+1. **Identifikasi dataset dan eksplorasi awal** — membaca file audio, mengelompokkan sampel berdasarkan kelas, dan memeriksa karakteristik awal audio.
+2. **Preprocessing audio** — menyamakan sampling rate menjadi 22.050 Hz, mengubah audio menjadi mono, serta menyeragamkan durasi menjadi 5 detik.
+3. **Filtering** — menerapkan Butterworth Band-Pass Filter dengan batas frekuensi 20–8.000 Hz.
+4. **Analisis Fundamental Frequency (F0)** — menghitung dan merangkum karakteristik frekuensi fundamental.
+5. **Analisis FFT** — mengamati spektrum frekuensi dan menghitung fitur seperti frekuensi dominan, amplitudo puncak, spectral centroid, spectral bandwidth, spectral rolloff, dan spectral flatness.
+6. **Ekstraksi MFCC** — mengekstraksi 13 koefisien MFCC beserta nilai mean dan standar deviasinya.
+7. **Analisis dan visualisasi** — menyajikan waveform, spektrum FFT, visualisasi MFCC, boxplot, serta heatmap fitur.
+8. **Penggabungan hasil** — menggabungkan fitur F0, FFT, dan MFCC ke dalam tabel hasil analisis.
 
-Dataset audio bersumber dari Google AudioSet sebagai sumber data suara yang digunakan dalam project ini.
+## Struktur Repositori
 
-## Tools dan Library
+```text
+Meow_Analyzer_Kelompok_11/
+├── README.md
+├── Meow_Analyzer_Kelompok_11.ipynb
+└── .gitignore
+```
 
-- Python
-- Google Colab
+Dataset audio tidak disertakan dalam repositori ini. Siapkan dataset secara terpisah mengikuti struktur folder berikut.
+
+## Struktur Folder Dataset
+
+Notebook saat ini menggunakan Google Drive dengan direktori utama:
+
+`/content/drive/MyDrive/PROJECT SMT 3/PSD`
+
+Di dalam direktori tersebut, letakkan folder audio dengan nama yang sesuai persis seperti yang digunakan pada notebook:
+
+```text
+PSD/
+├── 01. Meowing /
+│   ├── file_audio_1.wav
+│   └── ...
+├── 02. Purring/
+│   ├── file_audio_1.wav
+│   └── ...
+└── 03. Growling/
+    ├── file_audio_1.wav
+    └── ...
+```
+
+**Catatan:** Pada notebook, nama folder kelas pertama ditulis `01. Meowing ` dengan satu spasi di akhir. Samakan nama folder tersebut persis, atau sesuaikan nama folder pada dictionary `kelas_audio` di notebook. Format audio yang dibaca: WAV, MP3, FLAC, OGG, dan M4A.
+
+## Cara Menjalankan
+
+1. Unduh atau clone repositori ini.
+2. Buka [Google Colab](https://colab.research.google.com/).
+3. Upload file `Meow_Analyzer_Kelompok_11.ipynb` ke Google Colab.
+4. Siapkan dataset audio di Google Drive sesuai struktur folder di atas.
+5. Pastikan direktori `BASE_DIR` pada notebook mengarah ke folder dataset yang benar.
+6. Jalankan setiap cell secara berurutan dari bagian paling atas hingga selesai.
+7. Hasil tabel dan dokumentasi analisis akan disimpan pada folder `Dokumentasi/Hasil_Analisis_MFCC` di dalam direktori dataset Google Drive.
+
+## Library yang Digunakan
+
+Notebook memasang `librosa` dan `soundfile` pada tahap awal. Library lain yang digunakan:
+
 - NumPy
 - Pandas
 - Matplotlib
-- Librosa
+- SciPy
+- Seaborn
 - Scikit-learn
+- IPython
+- Google Colab Drive
 
-## Identitas Project
+## Teknologi dan Metode
 
-- **Mata Kuliah:** Pengolahan Sinyal Digital (PSD)
-- **Kelompok:** 11
-- **Nama Project:** Meow Analyzer
+- Python
+- Google Colab
+- Digital Signal Processing (DSP)
+- Butterworth Band-Pass Filtering
+- Fundamental Frequency (F0)
+- Fast Fourier Transform (FFT)
+- Mel-Frequency Cepstral Coefficients (MFCC)
+- StandardScaler untuk standardisasi fitur pada visualisasi heatmap
 
-## Repository
+## Catatan
 
-Repository ini berisi notebook, kode program, hasil analisis, dan dokumentasi implementasi pengolahan sinyal digital pada suara kucing.
+- Notebook dirancang untuk dijalankan di **Google Colab** karena menggunakan `google.colab.drive` untuk mengakses dataset di Google Drive.
+- Jalankan cell secara berurutan agar variabel dan hasil dari tahap sebelumnya tersedia.
+- Hasil analisis bergantung pada file audio yang disediakan. Repositori ini tidak menyertakan dataset audio.
+- Pastikan kapasitas penyimpanan Google Drive mencukupi untuk file audio dan hasil dokumentasi.
+
+---
+**Proyek Akhir Pengolahan Sinyal Digital — Kelompok 11**

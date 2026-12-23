@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Environment
+.venv/
+venv/
+env/
+
+# Dataset audio dan hasil olahan (tidak diunggah ke GitHub)
+*.wav
+*.mp3
+*.flac
+*.ogg
+*.m4a
+Dokumentasi/
