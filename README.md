@@ -31,8 +31,6 @@ Untuk membuka dan mengakses file kode/notebook project, silakan gunakan folder G
 
 **[Buka File Kode Meow Analyzer — Google Drive](https://drive.google.com/drive/folders/1TFq7R6Yccq78W8PnjQsMXrW4GpG2Q9ul?usp=drive_link)**
 
-Buka tautan tersebut, kemudian pilih file notebook project yang tersedia. Jika diminta izin akses, pastikan akun Google yang digunakan sudah memiliki akses ke folder tersebut. Agar anggota kelompok dan dosen dapat membukanya, atur akses folder Google Drive menjadi **Anyone with the link / Siapa saja yang memiliki link — Viewer** jika memang diizinkan.
-
 Notebook juga disediakan di repositori ini dengan nama `Meow_Analyzer_Kelompok_11.ipynb`.
 
 ## Struktur Repositori
@@ -43,41 +41,6 @@ Meow_Analyzer_Kelompok_11/
 ├── Meow_Analyzer_Kelompok_11.ipynb
 └── .gitignore
 ```
-
-Dataset audio tidak disertakan dalam repositori ini. Siapkan dataset secara terpisah mengikuti struktur folder berikut.
-
-## Struktur Folder Dataset
-
-Notebook saat ini menggunakan Google Drive dengan direktori utama:
-
-`/content/drive/MyDrive/PROJECT SMT 3/PSD`
-
-Di dalam direktori tersebut, letakkan folder audio dengan nama yang sesuai persis seperti yang digunakan pada notebook:
-
-```text
-PSD/
-├── 01. Meowing /
-│   ├── file_audio_1.wav
-│   └── ...
-├── 02. Purring/
-│   ├── file_audio_1.wav
-│   └── ...
-└── 03. Growling/
-    ├── file_audio_1.wav
-    └── ...
-```
-
-**Catatan:** Pada notebook, nama folder kelas pertama ditulis `01. Meowing ` dengan satu spasi di akhir. Samakan nama folder tersebut persis, atau sesuaikan nama folder pada dictionary `kelas_audio` di notebook. Format audio yang dibaca: WAV, MP3, FLAC, OGG, dan M4A.
-
-## Cara Menjalankan
-
-1. Buka [folder Google Drive project](https://drive.google.com/drive/folders/1TFq7R6Yccq78W8PnjQsMXrW4GpG2Q9ul?usp=drive_link) atau unduh notebook dari repositori ini.
-2. Buka [Google Colab](https://colab.research.google.com/).
-3. Buka notebook dari Google Drive atau upload file `Meow_Analyzer_Kelompok_11.ipynb` ke Google Colab.
-4. Siapkan dataset audio di Google Drive sesuai struktur folder di atas.
-5. Pastikan direktori `BASE_DIR` pada notebook mengarah ke folder dataset yang benar.
-6. Jalankan setiap cell secara berurutan dari bagian paling atas hingga selesai.
-7. Hasil tabel dan dokumentasi analisis akan disimpan pada folder `Dokumentasi/Hasil_Analisis_MFCC` di dalam direktori dataset Google Drive.
 
 ## Library yang Digunakan
 
@@ -102,13 +65,5 @@ Notebook memasang `librosa` dan `soundfile` pada tahap awal. Library lain yang d
 - Fast Fourier Transform (FFT)
 - Mel-Frequency Cepstral Coefficients (MFCC)
 - StandardScaler untuk standardisasi fitur pada visualisasi heatmap
-
-## Catatan
-
-- Notebook dirancang untuk dijalankan di **Google Colab** karena menggunakan `google.colab.drive` untuk mengakses dataset di Google Drive.
-- Jalankan cell secara berurutan agar variabel dan hasil dari tahap sebelumnya tersedia.
-- Hasil analisis bergantung pada file audio yang disediakan. Repositori ini tidak menyertakan dataset audio.
-- Pastikan kapasitas penyimpanan Google Drive mencukupi untuk file audio dan hasil dokumentasi.
-
 ---
 **Proyek Akhir Pengolahan Sinyal Digital — Kelompok 11**
