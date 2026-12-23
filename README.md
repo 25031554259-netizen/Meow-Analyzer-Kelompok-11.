@@ -25,6 +25,16 @@ Menerapkan teknik pengolahan sinyal digital untuk mengamati dan membandingkan ka
 7. **Analisis dan visualisasi** — menyajikan waveform, spektrum FFT, visualisasi MFCC, boxplot, serta heatmap fitur.
 8. **Penggabungan hasil** — menggabungkan fitur F0, FFT, dan MFCC ke dalam tabel hasil analisis.
 
+## Akses File Kode Project
+
+Untuk membuka dan mengakses file kode/notebook project, silakan gunakan folder Google Drive berikut:
+
+**[Buka File Kode Meow Analyzer — Google Drive](https://drive.google.com/drive/folders/1TFq7R6Yccq78W8PnjQsMXrW4GpG2Q9ul?usp=drive_link)**
+
+Buka tautan tersebut, kemudian pilih file notebook project yang tersedia. Jika diminta izin akses, pastikan akun Google yang digunakan sudah memiliki akses ke folder tersebut. Agar anggota kelompok dan dosen dapat membukanya, atur akses folder Google Drive menjadi **Anyone with the link / Siapa saja yang memiliki link — Viewer** jika memang diizinkan.
+
+Notebook juga disediakan di repositori ini dengan nama `Meow_Analyzer_Kelompok_11.ipynb`.
+
 ## Struktur Repositori
 
 ```text
@@ -61,9 +71,9 @@ PSD/
 
 ## Cara Menjalankan
 
-1. Unduh atau clone repositori ini.
+1. Buka [folder Google Drive project](https://drive.google.com/drive/folders/1TFq7R6Yccq78W8PnjQsMXrW4GpG2Q9ul?usp=drive_link) atau unduh notebook dari repositori ini.
 2. Buka [Google Colab](https://colab.research.google.com/).
-3. Upload file `Meow_Analyzer_Kelompok_11.ipynb` ke Google Colab.
+3. Buka notebook dari Google Drive atau upload file `Meow_Analyzer_Kelompok_11.ipynb` ke Google Colab.
 4. Siapkan dataset audio di Google Drive sesuai struktur folder di atas.
 5. Pastikan direktori `BASE_DIR` pada notebook mengarah ke folder dataset yang benar.
 6. Jalankan setiap cell secara berurutan dari bagian paling atas hingga selesai.
